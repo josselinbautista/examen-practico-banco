@@ -356,7 +356,6 @@ class BancoApp:
         )
         self.lbl_titular.pack(anchor="w", pady=(2, 0))
 
-        # Sección media: Saldo e importe
         frame_operaciones = tk.LabelFrame(
             self.ventana,
             text="",
